@@ -391,6 +391,14 @@
     "seed": 133732630,
     "createdAt": "2026-12-10"
   },
+  "two-plates": {
+    "key": "two-plates",
+    "description": "Two large flat slabs of rock side by side like puzzle pieces, one blue-gray and one tan, with a jagged crack running between them, seen at a slight angle from above. Plain transparent background, no text.",
+    "file": "assets/library/two-plates.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 259513324,
+    "createdAt": "2026-12-10"
+  },
   "volcano": {
     "key": "volcano",
     "description": "A cone-shaped volcano in brown and gray layers with a round crater at the top and no smoke. Plain transparent background, no text.",
