@@ -30,7 +30,7 @@ const ShotSchema = z.object({
     .nullable()
     .describe('big-number only: the value the counter runs up to, e.g. {value: 17000, decimals: 0, prefix: "", suffix: " mph"}.'),
   items: z.array(z.object({ text: z.string(), cueWord: z.string() })).describe("list only: 2-4 cards of max 6 words, each with the spoken word that drops it in. Else []."),
-  arrowLabels: z.array(z.string()).describe("arrows only: 2-4 one or two word labels, in CLOCKWISE order starting from the TOP arrow (four arrows: top, right, bottom, left; three: top, lower right, lower left). Else []."),
+  arrowLabels: z.array(z.string()).describe("arrows only: 2-4 one or two word labels, in CLOCKWISE order starting from the TOP arrow (four arrows: top, right, bottom, left; three: top, lower right, lower left; two: right, left). Else []."),
   direction: z.enum(["in", "out"]).nullable().describe("arrows only."),
   fromLabel: z.string().nullable().describe("progress only: start label."),
   toLabel: z.string().nullable().describe("progress only: end label."),

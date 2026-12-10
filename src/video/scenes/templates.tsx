@@ -385,7 +385,9 @@ const Arrows: React.FC<SceneProps> = ({ dur, props = {} }) => {
   const t = useTheme();
   const fps = useFps();
   const labels = (Array.isArray(props.labels) ? props.labels : []).slice(0, 4).map((l) => str(l));
-  const n = Math.max(labels.length, num(props.count, 4));
+  // Two labels mean a left/right pair (a pull or a squeeze); otherwise arrows go round from the top.
+  const n = labels.length === 2 ? 2 : Math.max(labels.length, num(props.count, 4));
+  const start = n === 2 ? 0 : -Math.PI / 2;
   const inward = props.direction !== "out";
   const at = f(props.arrowsAtMs, fps);
   const cx = 540;
@@ -396,7 +398,7 @@ const Arrows: React.FC<SceneProps> = ({ dur, props = {} }) => {
         <Cutout image={img(props.image)} size={460} />
       </Piece>
       {new Array(n).fill(0).map((_, i) => {
-        const ang = (i / n) * Math.PI * 2 - Math.PI / 2;
+        const ang = (i / n) * Math.PI * 2 + start;
         const r = 360;
         const x = cx + Math.cos(ang) * r;
         const y = cy + Math.sin(ang) * r * 0.85;
