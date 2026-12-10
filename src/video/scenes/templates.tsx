@@ -289,8 +289,8 @@ const Compare: React.FC<SceneProps> = ({ dur, props = {} }) => {
   const second = f(props.rightAtMs, fps);
   const pos = stacked
     ? [
-        { x: 540, y: 480, lx: 540, ly: 720 },
-        { x: 540, y: 900, lx: 540, ly: 1140 },
+        { x: 540, y: 430, lx: 540, ly: 650 },
+        { x: 540, y: 960, lx: 540, ly: 1180 },
       ]
     : [
         { x: 290, y: 680, lx: 290, ly: 990 },
@@ -316,7 +316,7 @@ const Compare: React.FC<SceneProps> = ({ dur, props = {} }) => {
         </Card>
       </Piece>
       {/* The joiner chip goes last so the second picture never covers it. */}
-      <Piece seed="cmp-vs" x={540} y={stacked ? 690 : 680} at={second} shadow={false}>
+      <Piece seed="cmp-vs" x={540} y={stacked ? 745 : 680} at={second} shadow={false}>
         <Card size={50} bg={t.colors.accent2} color={t.colors.paperWhite}>
           {str(props.joiner, "vs")}
         </Card>
