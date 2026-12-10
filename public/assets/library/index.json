@@ -135,6 +135,22 @@
     "seed": 986395452,
     "createdAt": "2026-11-27"
   },
+  "granite-chunk": {
+    "key": "granite-chunk",
+    "description": "A chunk of speckled light gray granite rock with small black and white flecks. Plain transparent background, no text.",
+    "file": "assets/library/granite-chunk.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 456672865,
+    "createdAt": "2026-12-10"
+  },
+  "half-dome": {
+    "key": "half-dome",
+    "description": "A huge gray granite rock dome standing alone, with a smooth rounded back sloping down on the left side and a sheer flat vertical cliff face on the right side. Plain transparent background, no text.",
+    "file": "assets/library/half-dome.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 876359115,
+    "createdAt": "2026-12-10"
+  },
   "human-spine": {
     "key": "human-spine",
     "description": "A side view of a human spine: a gently S-curved stack of bone-colored vertebrae separated by soft pink cushion-like discs",
@@ -173,6 +189,14 @@
     "file": "assets/library/lake-water-drop.png",
     "model": "fal-ai/flux/dev",
     "seed": 552596563,
+    "createdAt": "2026-12-10"
+  },
+  "magma-blob": {
+    "key": "magma-blob",
+    "description": "A glowing blob of molten rock in bright orange and red, with darker cooling crust around its edges. Plain transparent background, no text.",
+    "file": "assets/library/magma-blob.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 200173182,
     "createdAt": "2026-12-10"
   },
   "mammoth": {
@@ -405,6 +429,22 @@
     "file": "assets/library/two-plates.png",
     "model": "fal-ai/flux/dev",
     "seed": 259513324,
+    "createdAt": "2026-12-10"
+  },
+  "u-valley": {
+    "key": "u-valley",
+    "description": "A wide U-shaped valley with steep gray rock walls on both sides and a flat green floor. Plain transparent background, no text.",
+    "file": "assets/library/u-valley.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 27023874,
+    "createdAt": "2026-12-10"
+  },
+  "v-valley": {
+    "key": "v-valley",
+    "description": "A deep V-shaped canyon between two steep green and gray slopes, with a thin blue river at the bottom. Plain transparent background, no text.",
+    "file": "assets/library/v-valley.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 865322304,
     "createdAt": "2026-12-10"
   },
   "volcano": {
