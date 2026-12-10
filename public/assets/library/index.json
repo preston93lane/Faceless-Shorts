@@ -111,6 +111,14 @@
     "seed": 963773034,
     "createdAt": "2026-11-27"
   },
+  "lake-water-drop": {
+    "key": "lake-water-drop",
+    "description": "A single plump teardrop of deep blue water with a curved white highlight. Plain transparent background, no text.",
+    "file": "assets/library/lake-water-drop.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 552596563,
+    "createdAt": "2026-12-10"
+  },
   "measuring-tape": {
     "key": "measuring-tape",
     "description": "A yellow cloth measuring tape partly unrolled in a gentle curve, with evenly spaced thin black tick marks along its edge and no numbers, ending in a small metal tip. Paper-cutout style with a white sticker border, plain background, no text.",
@@ -191,6 +199,14 @@
     "seed": 83813084,
     "createdAt": "2026-11-27"
   },
+  "spring-bubbles": {
+    "key": "spring-bubbles",
+    "description": "A short vertical column of round light blue bubbles of different sizes rising from a small dark round opening at the bottom. Plain transparent background, no text.",
+    "file": "assets/library/spring-bubbles.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 363009905,
+    "createdAt": "2026-12-10"
+  },
   "stopwatch": {
     "key": "stopwatch",
     "description": "A round silver stopwatch with a plain white face, small black tick marks around the edge, a single thin black hand, and a round push button on top",
@@ -246,5 +262,13 @@
     "model": "fal-ai/flux/dev",
     "seed": 102173150,
     "createdAt": "2026-11-27"
+  },
+  "tufa-tower": {
+    "key": "tufa-tower",
+    "description": "A single tall knobby stone tower in pale cream and light gray, with a lumpy bumpy surface like dripped wet sand, wider at the base and rounded at the top, standing upright. Plain transparent background, no text.",
+    "file": "assets/library/tufa-tower.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 133732630,
+    "createdAt": "2026-12-10"
   }
 }

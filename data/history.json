@@ -95,5 +95,22 @@
       "progress",
       "hero"
     ]
+  },
+  {
+    "id": "mono-lake-tufa-towers",
+    "title": "How Did These Stone Towers Grow Underwater in Mono Lake?",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "hero",
+      "fact",
+      "compare",
+      "list",
+      "fact",
+      "progress",
+      "hero",
+      "fact"
+    ]
   }
 ]
