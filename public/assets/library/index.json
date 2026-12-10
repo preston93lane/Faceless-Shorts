@@ -31,6 +31,14 @@
     "seed": 862584418,
     "createdAt": "2026-11-27"
   },
+  "brown-land-slab": {
+    "key": "brown-land-slab",
+    "description": "A thick flat rectangular slab of brown layered paper ground, with a tan top and darker brown stripes along its side.",
+    "file": "assets/library/brown-land-slab.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 592831301,
+    "createdAt": "2026-12-10"
+  },
   "city-skyline": {
     "key": "city-skyline",
     "description": "A row of tall city buildings side by side: rectangular towers of different heights in gray, blue and tan with neat rows of small yellow lit windows and flat or pointed roofs, standing on a flat base line. Paper-cutout style with a white sticker border.",
@@ -38,6 +46,22 @@
     "model": "fal-ai/flux/dev",
     "seed": 627896771,
     "createdAt": "2026-11-27"
+  },
+  "cracker": {
+    "key": "cracker",
+    "description": "A thick flat square cracker in golden tan with a grid of small round holes on top and a jagged zigzag crack running across its middle.",
+    "file": "assets/library/cracker.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 923464101,
+    "createdAt": "2026-12-10"
+  },
+  "desert-valley-flag": {
+    "key": "desert-valley-flag",
+    "description": "A flat wide slab of tan and orange desert ground with a shallow dip in the middle, a wavy blue line of paper across the top, and a small red flag on a thin pole standing in the dip.",
+    "file": "assets/library/desert-valley-flag.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 316618937,
+    "createdAt": "2026-12-10"
   },
   "earth": {
     "key": "earth",
@@ -135,6 +159,14 @@
     "seed": 559588166,
     "createdAt": "2026-11-27"
   },
+  "small-flag": {
+    "key": "small-flag",
+    "description": "A small flat red triangular flag made of layered cut paper, attached to a thin straight gray paper pole, with a clean white border around the whole cutout, no shading, no fabric texture, and no text or symbols.",
+    "file": "assets/library/small-flag.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 946856642,
+    "createdAt": "2026-12-10"
+  },
   "speedometer": {
     "key": "speedometer",
     "description": "A round speedometer dial with a white face, black tick marks around the curved edge, and a red needle pointing far to the right, set in a dark gray rim",
@@ -182,6 +214,14 @@
     "model": "fal-ai/flux/dev",
     "seed": 87731048,
     "createdAt": "2026-11-27"
+  },
+  "tall-mountain-block": {
+    "key": "tall-mountain-block",
+    "description": "A tall, blocky mountain in layered brown and rust paper with a flat sloped top and a few lighter ridges.",
+    "file": "assets/library/tall-mountain-block.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 652450312,
+    "createdAt": "2026-12-10"
   },
   "tardigrade": {
     "key": "tardigrade",
