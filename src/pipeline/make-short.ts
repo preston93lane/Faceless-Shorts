@@ -63,7 +63,7 @@ export async function makeShort(
   llm: ClaudeLlm,
   script: Script,
   spoken: Spoken,
-  opts: { scriptDir?: string; maxQaRounds?: number; budgetUsd?: number } = {},
+  opts: { scriptDir?: string; maxQaRounds?: number; budgetUsd?: number; skipChecks?: boolean } = {},
 ) {
   const budget = opts.budgetUsd ?? VIDEO_BUDGET_USD;
   const start = llm.ledger.totalUsd;
@@ -114,10 +114,13 @@ export async function makeShort(
     ledger: llm.ledger,
     log,
     attempts: 2,
-    verify: (png: Buffer, s: { key: string; description: string }) => {
-      guard(`checking ${s.key}`);
-      return checkImage(llm, png, s);
-    },
+    // --skip-checks: no Claude call per picture; every generated picture is used as is.
+    verify: opts.skipChecks
+      ? undefined
+      : (png: Buffer, s: { key: string; description: string }) => {
+          guard(`checking ${s.key}`);
+          return checkImage(llm, png, s);
+        },
   };
   const before = new Set(Object.keys(await loadLibrary()));
   const images = new Map<string, LibraryEntry | null>();
@@ -138,6 +141,10 @@ export async function makeShort(
     await writeFile(join(dir, "spec.json"), JSON.stringify({ spec }, null, 2));
     log(`render: round ${round}`);
     renderSpec(spec, out);
+    if (opts.skipChecks) {
+      log("qa: skipped (--skip-checks)");
+      break;
+    }
     guard("the QA review");
     log("qa: reviewing");
     qa = await runQa({ llm, file: out, spec, script, storyboard, recent, newImages: newImages() });
@@ -161,7 +168,7 @@ export async function makeShort(
   const review = [
     scriptReview,
     ``,
-    qa ? qaMarkdown(qa) : "",
+    qa ? qaMarkdown(qa) : "## QA\nSkipped (--skip-checks): no automated picture or video review. Watch it before posting.",
     ``,
     `## Shots`,
     ...storyboard.shots.map((s, i) => `${i + 1}. ${s.template} (${s.beatId}) ${s.text ?? s.imageLabel ?? s.image ?? ""}`),
@@ -182,7 +189,16 @@ export async function makeShort(
 const isMain = process.argv[1]?.endsWith("make-short.ts");
 if (isMain) {
   const { values } = parseArgs({
-    options: { from: { type: "string" }, research: { type: "string" }, topic: { type: "string" }, series: { type: "string" }, notes: { type: "string" }, now: { type: "boolean", default: false } },
+    options: {
+      from: { type: "string" },
+      research: { type: "string" },
+      topic: { type: "string" },
+      series: { type: "string" },
+      notes: { type: "string" },
+      now: { type: "boolean", default: false },
+      // Render with no Claude review steps (image checks, QA). Needs storyboard.json already in out/videos/<slug>/.
+      "skip-checks": { type: "boolean", default: false },
+    },
   });
   const llm = new ClaudeLlm(undefined, undefined, { batch: !values.now });
   let script: Script;
@@ -215,7 +231,7 @@ if (isMain) {
   }
   let r: Awaited<ReturnType<typeof makeShort>>;
   try {
-    r = await makeShort(llm, script, spoken, { scriptDir });
+    r = await makeShort(llm, script, spoken, { scriptDir, skipChecks: values["skip-checks"] });
   } catch (e) {
     if (e instanceof OverBudget) {
       console.log(`NEEDS HUMAN (over budget): ${e.message}. Cached steps are kept; rerun to continue.`);
@@ -223,6 +239,7 @@ if (isMain) {
     }
     throw e;
   }
-  console.log(`${r.qa?.pass ? "READY FOR REVIEW" : "NEEDS HUMAN"}: ${r.out}  (${r.review}, cost $${r.cost.toFixed(2)})`);
-  process.exit(r.qa?.pass ? 0 : 2);
+  const ready = r.qa?.pass || values["skip-checks"];
+  console.log(`${ready ? "READY FOR REVIEW" : "NEEDS HUMAN"}: ${r.out}  (${r.review}, cost $${r.cost.toFixed(2)})`);
+  process.exit(ready ? 0 : 2);
 }
