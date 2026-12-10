@@ -55,9 +55,9 @@ export function claimsForPrompt(script: Script, claims = script.claims): string 
   return claims.map((c) => claimLine(script, c)).join("\n");
 }
 
-/** Searches allowed for one research call: about 1 per claim, capped at 8 (cost, 2026-11-27). */
+/** Searches allowed for one research call: about 1 per claim, at least 5 (3 often ran out before finding 2 reputable sites, 2026-12-10), capped at 8. */
 export function searchBudget(claimCount: number): number {
-  return Math.min(8, Math.max(3, claimCount));
+  return Math.min(8, Math.max(5, claimCount));
 }
 
 /** A check of an earlier version of the script, so unchanged claims are not researched again. */
