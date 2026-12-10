@@ -119,6 +119,22 @@
     "seed": 568842612,
     "createdAt": "2026-11-27"
   },
+  "ice-sheet": {
+    "key": "ice-sheet",
+    "description": "A thick slab of white and pale blue ice with a flat top and cracked, jagged edges. Plain transparent background, no text.",
+    "file": "assets/library/ice-sheet.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 873657492,
+    "createdAt": "2026-12-10"
+  },
+  "island-rocks": {
+    "key": "island-rocks",
+    "description": "A small cluster of jagged gray rocky islands poking out of a small oval patch of blue water. Plain transparent background, no text.",
+    "file": "assets/library/island-rocks.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 418642869,
+    "createdAt": "2026-12-10"
+  },
   "kid-figure": {
     "key": "kid-figure",
     "description": "A calm adult person in paper-cutout style with adult body proportions: short brown hair, a simple neutral face, a red T-shirt, blue jeans or long shorts, and white sneakers. Two arms and two legs are spread out wide as if floating weightlessly. Plain style with no oversized head or rosy cheeks.",
@@ -167,6 +183,14 @@
     "seed": 55469795,
     "createdAt": "2026-11-27"
   },
+  "ocean-wave": {
+    "key": "ocean-wave",
+    "description": "A single curling blue ocean wave with white foam along its crest. Plain transparent background, no text.",
+    "file": "assets/library/ocean-wave.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 606678746,
+    "createdAt": "2026-12-10"
+  },
   "oil-drop": {
     "key": "oil-drop",
     "description": "A single glossy black teardrop with a warm amber-brown highlight on one side. Plain transparent background, no text.",
@@ -198,6 +222,14 @@
     "model": "fal-ai/flux/dev",
     "seed": 559588166,
     "createdAt": "2026-11-27"
+  },
+  "river-valley": {
+    "key": "river-valley",
+    "description": "A winding blue river ribbon running between two rounded green and tan hills. Plain transparent background, no text.",
+    "file": "assets/library/river-valley.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 561800484,
+    "createdAt": "2026-12-10"
   },
   "saber-tooth-cat": {
     "key": "saber-tooth-cat",
