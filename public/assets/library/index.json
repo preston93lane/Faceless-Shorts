@@ -143,14 +143,6 @@
     "seed": 456672865,
     "createdAt": "2026-12-10"
   },
-  "half-dome": {
-    "key": "half-dome",
-    "description": "A huge gray granite rock dome standing alone, with a smooth rounded back sloping down on the left side and a sheer flat vertical cliff face on the right side. Plain transparent background, no text.",
-    "file": "assets/library/half-dome.png",
-    "model": "fal-ai/flux/dev",
-    "seed": 876359115,
-    "createdAt": "2026-12-10"
-  },
   "human-spine": {
     "key": "human-spine",
     "description": "A side view of a human spine: a gently S-curved stack of bone-colored vertebrae separated by soft pink cushion-like discs",
@@ -295,14 +287,6 @@
     "seed": 204421548,
     "createdAt": "2026-12-10"
   },
-  "saber-tooth-cat": {
-    "key": "saber-tooth-cat",
-    "description": "A sturdy prehistoric big cat in tan and light brown with two long curved white upper fangs, a short stubby tail and thick legs, standing calmly, side view. Plain transparent background, no text.",
-    "file": "assets/library/saber-tooth-cat.png",
-    "model": "fal-ai/flux/dev",
-    "seed": 418236449,
-    "createdAt": "2026-12-10"
-  },
   "salton-lake": {
     "key": "salton-lake",
     "description": "A wide flat light blue lake lying in a sandy tan desert basin, with low brown mountains along the far edge, seen at an angle from above. Plain transparent background, no text.",
@@ -417,10 +401,10 @@
   },
   "tufa-tower": {
     "key": "tufa-tower",
-    "description": "A single tall knobby stone tower in pale cream and light gray, with a lumpy bumpy surface like dripped wet sand, wider at the base and rounded at the top, standing upright. Plain transparent background, no text.",
+    "description": "One single rough natural rock column in pale cream and light gray, irregular and knobby all over with holes and bumps like coral or a dripped sandcastle, slightly wider at the base, uneven rounded top. It is one solid continuous column, not stacked stones or pebbles. Plain transparent background, no text.",
     "file": "assets/library/tufa-tower.png",
     "model": "fal-ai/flux/dev",
-    "seed": 133732630,
+    "seed": 291204880,
     "createdAt": "2026-12-10"
   },
   "two-plates": {
