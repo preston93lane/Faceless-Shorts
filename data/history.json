@@ -97,23 +97,6 @@
     ]
   },
   {
-    "id": "mono-lake-tufa-towers",
-    "title": "How Did These Stone Towers Grow Underwater in Mono Lake?",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "hero",
-      "fact",
-      "compare",
-      "list",
-      "fact",
-      "progress",
-      "hero",
-      "fact"
-    ]
-  },
-  {
     "id": "la-brea-tar-pits-formed",
     "title": "Why Are There Ice Age Fossils Bubbling Up in Los Angeles?",
     "series": "HOW IT FORMED",
@@ -261,6 +244,23 @@
       "progress",
       "list",
       "hero"
+    ]
+  },
+  {
+    "id": "mono-lake-tufa-towers",
+    "title": "How Did These Stone Towers Grow Underwater in Mono Lake?",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "hero",
+      "fact",
+      "compare",
+      "list",
+      "fact",
+      "progress",
+      "hero",
+      "fact"
     ]
   }
 ]
