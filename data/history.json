@@ -97,24 +97,6 @@
     ]
   },
   {
-    "id": "la-brea-tar-pits-formed",
-    "title": "Why Are There Ice Age Fossils Bubbling Up in Los Angeles?",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "progress",
-      "fact",
-      "hero",
-      "compare",
-      "big-number",
-      "fact",
-      "list",
-      "count",
-      "hero"
-    ]
-  },
-  {
     "id": "san-francisco-bay-river-valley",
     "title": "San Francisco Bay Was Once a River Valley You Could Walk",
     "series": "HOW IT FORMED",
@@ -261,6 +243,24 @@
       "progress",
       "hero",
       "fact"
+    ]
+  },
+  {
+    "id": "la-brea-tar-pits-formed",
+    "title": "Why Are There Ice Age Fossils Bubbling Up in Los Angeles?",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "progress",
+      "fact",
+      "hero",
+      "compare",
+      "big-number",
+      "fact",
+      "list",
+      "count",
+      "hero"
     ]
   }
 ]
