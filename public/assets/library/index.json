@@ -143,6 +143,14 @@
     "seed": 456672865,
     "createdAt": "2026-12-10"
   },
+  "half-dome": {
+    "key": "half-dome",
+    "description": "A single huge smooth gray granite dome shaped like half of a ball resting on the ground: the left side is a smooth, evenly rounded curve rising to a broad rounded top, and the right side is one flat, sheer vertical cliff face that drops straight down, as if the ball were cut with a knife. No pointed peaks, no jagged ridges. Plain transparent background, no text.",
+    "file": "assets/library/half-dome.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 656877992,
+    "createdAt": "2026-12-10"
+  },
   "human-spine": {
     "key": "human-spine",
     "description": "A side view of a human spine: a gently S-curved stack of bone-colored vertebrae separated by soft pink cushion-like discs",

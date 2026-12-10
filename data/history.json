@@ -97,22 +97,6 @@
     ]
   },
   {
-    "id": "volcano-that-traveled-195-miles",
-    "title": "The Volcano That Got Split in Half and Traveled 195 Miles",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "hero",
-      "compare",
-      "big-number",
-      "fact",
-      "progress",
-      "compare",
-      "hero"
-    ]
-  },
-  {
     "id": "yosemite-valley-half-dome-formation",
     "title": "How Did Yosemite Valley and Half Dome Really Form?",
     "series": "HOW IT FORMED",
@@ -260,6 +244,22 @@
       "big-number",
       "progress",
       "fact",
+      "hero"
+    ]
+  },
+  {
+    "id": "volcano-that-traveled-195-miles",
+    "title": "The Volcano That Got Split in Half and Traveled 195 Miles",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "hero",
+      "compare",
+      "big-number",
+      "fact",
+      "progress",
+      "compare",
       "hero"
     ]
   }
