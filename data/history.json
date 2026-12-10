@@ -213,5 +213,21 @@
       "fact",
       "hero"
     ]
+  },
+  {
+    "id": "volcano-that-traveled-195-miles",
+    "title": "The Volcano That Got Split in Half and Traveled 195 Miles",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "hero",
+      "compare",
+      "big-number",
+      "fact",
+      "progress",
+      "compare",
+      "hero"
+    ]
   }
 ]

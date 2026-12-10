@@ -263,6 +263,14 @@
     "seed": 561800484,
     "createdAt": "2026-12-10"
   },
+  "rock-spires": {
+    "key": "rock-spires",
+    "description": "A cluster of tall knobby reddish-tan rock spires and towers with rounded tops and rough craggy sides. Plain transparent background, no text.",
+    "file": "assets/library/rock-spires.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 204421548,
+    "createdAt": "2026-12-10"
+  },
   "saber-tooth-cat": {
     "key": "saber-tooth-cat",
     "description": "A sturdy prehistoric big cat in tan and light brown with two long curved white upper fangs, a short stubby tail and thick legs, standing calmly, side view. Plain transparent background, no text.",
@@ -405,6 +413,14 @@
     "file": "assets/library/volcano.png",
     "model": "fal-ai/flux/dev",
     "seed": 503571177,
+    "createdAt": "2026-12-10"
+  },
+  "volcano-half": {
+    "key": "volcano-half",
+    "description": "The left half of a cone-shaped brown and gray volcano, cut straight down the middle so only one half stands, showing layered rock on the flat cut side. Plain transparent background, no text.",
+    "file": "assets/library/volcano-half.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 355458570,
     "createdAt": "2026-12-10"
   }
 }
