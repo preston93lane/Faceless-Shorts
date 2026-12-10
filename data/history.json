@@ -164,5 +164,21 @@
       "progress",
       "hero"
     ]
+  },
+  {
+    "id": "salton-sea-accident-lake",
+    "title": "California's Biggest Lake Was Created by a Mistake",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "fact",
+      "hero",
+      "fact",
+      "count",
+      "compare",
+      "list",
+      "hero"
+    ]
   }
 ]

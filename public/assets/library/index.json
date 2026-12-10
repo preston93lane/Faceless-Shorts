@@ -39,6 +39,14 @@
     "seed": 862584418,
     "createdAt": "2026-11-27"
   },
+  "broken-gate": {
+    "key": "broken-gate",
+    "description": "A wooden gate made of vertical planks, broken in the middle with a jagged gap, and blue water gushing through the gap. Plain transparent background, no text.",
+    "file": "assets/library/broken-gate.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 768618840,
+    "createdAt": "2026-12-10"
+  },
   "brown-land-slab": {
     "key": "brown-land-slab",
     "description": "A thick flat rectangular block of ground in paper-cutout style with a smooth tan top face and a straight-sided front with evenly spaced horizontal dark brown and tan stripes, clean edges, seen at a slight angle.",
@@ -237,6 +245,14 @@
     "file": "assets/library/saber-tooth-cat.png",
     "model": "fal-ai/flux/dev",
     "seed": 418236449,
+    "createdAt": "2026-12-10"
+  },
+  "salton-lake": {
+    "key": "salton-lake",
+    "description": "A wide flat light blue lake lying in a sandy tan desert basin, with low brown mountains along the far edge, seen at an angle from above. Plain transparent background, no text.",
+    "file": "assets/library/salton-lake.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 845066862,
     "createdAt": "2026-12-10"
   },
   "small-flag": {
