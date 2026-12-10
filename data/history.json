@@ -97,23 +97,6 @@
     ]
   },
   {
-    "id": "death-valley-lowest-place",
-    "title": "How Death Valley Became the Lowest Place in North America",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "big-number",
-      "arrows",
-      "hero",
-      "fact",
-      "compare",
-      "progress",
-      "list",
-      "hero"
-    ]
-  },
-  {
     "id": "mono-lake-tufa-towers",
     "title": "How Did These Stone Towers Grow Underwater in Mono Lake?",
     "series": "HOW IT FORMED",
@@ -259,6 +242,23 @@
       "compare",
       "fact",
       "hero",
+      "list",
+      "hero"
+    ]
+  },
+  {
+    "id": "death-valley-lowest-place",
+    "title": "How Death Valley Became the Lowest Place in North America",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "big-number",
+      "arrows",
+      "hero",
+      "fact",
+      "compare",
+      "progress",
       "list",
       "hero"
     ]
