@@ -59,16 +59,25 @@ export type VerifiedPack = ResearchPack & {
 export type UrlProbe = (url: string) => Promise<{ status: number } | { error: string }>;
 
 export const fetchProbe: UrlProbe = async (url) => {
+  // Government science sites (usgs.gov especially) can take 15-25 s to answer, so allow 30 s.
   const get = (method: "HEAD" | "GET") =>
-    fetch(url, { method, redirect: "follow", signal: AbortSignal.timeout(15_000), headers: { "user-agent": "Mozilla/5.0 (fact-check link checker)" } });
-  try {
+    fetch(url, { method, redirect: "follow", signal: AbortSignal.timeout(30_000), headers: { "user-agent": "Mozilla/5.0 (fact-check link checker)" } });
+  const attempt = async () => {
     let res = await get("HEAD");
     // Some servers reject HEAD; ask again with GET before deciding.
     if (res.status === 405 || res.status === 403 || res.status >= 500) res = await get("GET");
     await res.body?.cancel();
     return { status: res.status };
-  } catch (e) {
-    return { error: e instanceof Error ? e.message : String(e) };
+  };
+  try {
+    return await attempt();
+  } catch {
+    // One retry: slow sites often answer the second time.
+    try {
+      return await attempt();
+    } catch (e) {
+      return { error: e instanceof Error ? e.message : String(e) };
+    }
   }
 };
 

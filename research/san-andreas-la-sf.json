@@ -1,0 +1,80 @@
+{
+  "topic": "Los Angeles and San Francisco are sliding toward each other",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "The San Andreas Fault is the boundary between the Pacific Plate and the North American Plate; the two plates slide horizontally past each other (a strike-slip or transform boundary).",
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/earthq3/safaultgip.html",
+          "publisher": "USGS",
+          "supports": "The San Andreas fault system marks the boundary between the Pacific and North American plates."
+        },
+        {
+          "url": "https://www.usgs.gov/faqs/will-california-eventually-fall-ocean",
+          "publisher": "USGS",
+          "supports": "FAQ: plates move horizontally past one another along the San Andreas."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "The Pacific Plate (west of the fault, with Los Angeles) moves northwest relative to the North American Plate (east of the fault, with San Francisco) by about 2 inches (about 50 mm) per year, summed across the whole plate boundary zone.",
+      "sayItLike": "The plate with LA on it slides northwest about 2 inches a year, about as fast as your fingernails grow.",
+      "caveats": "That 2 inches is spread across many faults, not all on the San Andreas itself, and it is an average; the fault mostly moves in sudden earthquakes.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/will-california-eventually-fall-ocean",
+          "publisher": "USGS",
+          "supports": "FAQ gives about two inches per year of plate motion."
+        },
+        {
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science/back-future-san-andreas-fault",
+          "publisher": "USGS",
+          "supports": "Back to the Future on the San Andreas: plates move about 50 mm per year across the boundary."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Because the plates slide sideways, California is not going to fall into the ocean; instead, Los Angeles and San Francisco will someday be next to each other.",
+      "caveats": "Say 'millions of years'; published timescales differ (roughly 15 to 25 million years), so do not give one exact number.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/will-california-eventually-fall-ocean",
+          "publisher": "USGS",
+          "supports": "FAQ: California is not going to fall into the ocean; LA and SF will one day be adjacent."
+        },
+        {
+          "url": "https://www.usgs.gov/programs/earthquake-hazards/science/back-future-san-andreas-fault",
+          "publisher": "USGS",
+          "supports": "Projects LA moving north toward SF over millions of years."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "The San Andreas fault system is more than 800 miles long (about 1,300 km).",
+      "caveats": "Some older USGS material says more than 650 miles; 'about 800 miles' is the current system figure.",
+      "sources": [
+        {
+          "url": "https://pubs.usgs.gov/gip/earthq3/safaultgip.html",
+          "publisher": "USGS",
+          "supports": "The entire San Andreas fault system is more than 800 miles long."
+        },
+        {
+          "url": "https://www.livescience.com/45294-san-andreas-fault.html",
+          "publisher": "Live Science",
+          "supports": "Describes the San Andreas as roughly 800 miles long."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say California will fall into the ocean or break off.",
+    "Do not say the San Andreas alone moves LA 2 inches a year; USGS calls that misleading because the motion is spread over many faults."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

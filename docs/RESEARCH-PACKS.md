@@ -68,7 +68,7 @@ For each topic below, research it on the web and produce one research pack as JS
 }
 
 Rules:
-- series is one of: WHAT IF?, HOW IT WORKS, ANIMAL SUPERPOWERS, YOUR AMAZING BODY, WILD BIOLOGY, SPACE & SCALE, MYTH BUSTED.
+- series is one of: WHAT IF?, HOW IT WORKS, ANIMAL SUPERPOWERS, YOUR AMAZING BODY, WILD BIOLOGY, SPACE & SCALE, HOW IT FORMED, MYTH BUSTED.
 - 8–15 facts per topic: the core answer, the surprising "crazy part", the key numbers (with units, and the US-customary version where it helps), and 2–3 bonus facts deep enough for the TikTok version.
 - Every fact needs at least 2 sources from DIFFERENT websites, and each must say what the fact says, numbers included.
 - Only these sources count: government science agencies and universities (.gov, .edu, .ac.uk and similar), NASA, ESA, NOAA, NIH, the Smithsonian, natural history museums, Britannica, peer-reviewed journals and arXiv (Nature, Science, PNAS, AIP, APS, IOP, PLOS, Frontiers, Cell…), and established science journalism (National Geographic, Scientific American, New Scientist, Smithsonian Magazine, Live Science, Space.com, Phys.org, Science News, Quanta, PBS, BBC, HowStuffWorks, Physics World). Not Wikipedia, Reddit, Quora, YouTube, content farms or trivia sites (Wikipedia can point you to real sources).

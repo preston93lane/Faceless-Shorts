@@ -58,6 +58,7 @@ Each series has its own badge at the top of the frame:
 - **YOUR AMAZING BODY**
 - **WILD BIOLOGY**: mind-blowing biochemistry and life science (cells, molecules, microbes, plants, DNA). Added 2026-11-27 at the owner's request; badge name confirmed by the owner the same day.
 - **SPACE & SCALE**
+- **HOW IT FORMED**: geology and geography, how famous places and landforms were made. Added 2026-12-10 for the owner's California batch (badge name chosen by Claude; easy to rename).
 - **MYTH BUSTED**
 
 **Launch focus (first two weeks), owner pick of 2026-11-27:** WHAT IF?, YOUR AMAZING BODY, WILD BIOLOGY, SPACE & SCALE.

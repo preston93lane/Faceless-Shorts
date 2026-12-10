@@ -1,0 +1,95 @@
+{
+  "topic": "How did Yosemite Valley and Half Dome form?",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "Half Dome is made of granodiorite, a granite-like rock that formed when molten rock (magma) cooled and hardened slowly deep underground, thousands of feet below the surface.",
+      "sayItLike": "Half Dome started as melted rock that cooled into stone miles underground.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/how-did-half-dome-massive-rock-monument-yosemite-national-park-acquire-its-unique-shape?page=1",
+          "publisher": "USGS",
+          "supports": "FAQ: Half Dome's granodiorite crystallized from magma deep below the surface."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/geology-tour-formation-of-half-dome-stop-4.htm",
+          "publisher": "National Park Service",
+          "supports": "Geology tour stop on Half Dome: the rock formed from magma that cooled underground."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "Yosemite's granite was later exposed when the land rose (uplift of the Sierra Nevada) and the rock above it eroded away.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/yose/learn/nature/geology-exhibits.htm",
+          "publisher": "National Park Service",
+          "supports": "Geology exhibits: magma cooled into granite, then uplift and erosion exposed it."
+        },
+        {
+          "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-and-hydrology-yosemite-national-park",
+          "publisher": "USGS",
+          "supports": "Yosemite geology overview: granitic rock exposed by uplift and erosion."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Rivers first cut V-shaped canyons; during ice ages, glaciers flowed through and reshaped them into broad U-shaped valleys like Yosemite Valley.",
+      "caveats": "Rivers did much of the deepening before glaciers; how much each did is still studied, so do not say glaciers carved the whole valley alone.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/yose/learn/nature/geology-exhibits.htm",
+          "publisher": "National Park Service",
+          "supports": "Exhibits describe river-cut canyons later widened and deepened by glaciers."
+        },
+        {
+          "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-and-hydrology-yosemite-national-park",
+          "publisher": "USGS",
+          "supports": "Glaciers reshaped Yosemite's canyons."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "Half Dome's sheer face formed along a set of near-vertical cracks (joints) in the rock; rock broke away along those cracks, and glaciers carried the broken rock away.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/how-did-half-dome-massive-rock-monument-yosemite-national-park-acquire-its-unique-shape?page=1",
+          "publisher": "USGS",
+          "supports": "FAQ: the sheer face follows vertical fractures; glaciers removed the loosened rock."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/geology-tour-formation-of-half-dome-stop-4.htm",
+          "publisher": "National Park Service",
+          "supports": "The face formed along vertical joints; glacier ice plucked rock from below."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "Half Dome's rounded top was never covered by glacier ice; it got its dome shape from exfoliation, where curved sheets of rock peel off the surface like layers of an onion.",
+      "sayItLike": "The top was never under the ice. It's rounded because the rock peels off in curved sheets, like an onion.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/faqs/how-did-half-dome-massive-rock-monument-yosemite-national-park-acquire-its-unique-shape?page=1",
+          "publisher": "USGS",
+          "supports": "FAQ: rounded shape from exfoliation; the summit stood above the glaciers."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/geology-tour-formation-of-half-dome-stop-4.htm",
+          "publisher": "National Park Service",
+          "supports": "Exfoliation sheets shaped the dome."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say a glacier sliced Half Dome in half or that the 'other half' slid away; the dome was never a complete round dome. The face formed along vertical cracks.",
+    "Do not say glaciers covered the top of Half Dome."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

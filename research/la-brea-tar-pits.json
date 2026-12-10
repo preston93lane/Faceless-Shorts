@@ -1,0 +1,95 @@
+{
+  "topic": "How the La Brea Tar Pits formed in the middle of Los Angeles",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "The La Brea Tar Pits are natural asphalt seeps: crude oil from the Salt Lake Oil Field underground rises to the surface along cracks such as the 6th Street Fault.",
+      "sources": [
+        {
+          "url": "https://cmgds.marine.usgs.gov/data/walrus/seeps/la_brea.html",
+          "publisher": "USGS",
+          "supports": "La Brea seeps are fed by oil from the Salt Lake Oil Field rising along the 6th Street Fault."
+        },
+        {
+          "url": "https://ucmp.berkeley.edu/quaternary/labrea.php",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "Oil seeps to the surface at Rancho La Brea."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "At the surface, the lighter parts of the oil evaporate, leaving thick, sticky asphalt in pools.",
+      "caveats": "It is asphalt, not true tar.",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/quaternary/labrea.php",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "The light fraction of the oil evaporates, leaving heavy tar, or asphalt, in sticky pools."
+        },
+        {
+          "url": "https://www.britannica.com/place/La-Brea-Tar-Pits",
+          "publisher": "Britannica",
+          "supports": "Pits of asphalt formed from oil seeping to the surface."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Animals that wandered into the sticky asphalt got stuck; predators and scavengers that came to eat them often got stuck too, so the fossils include many more meat-eaters than plant-eaters (roughly 90% of the mammal fossils are carnivores).",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/quaternary/labrea.php",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "Predators chasing prey into the tar would both become trapped; most mammal fossils are carnivores."
+        },
+        {
+          "url": "https://www.smithsonianmag.com/travel/evotourism/La-Brea-Tar-Pits-California.html",
+          "publisher": "Smithsonian Magazine",
+          "supports": "Trapped animals lured predators that became trapped too."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "The oldest material found at the seeps is about 38,000 years old, from the last ice age; famous finds include saber-toothed cats, dire wolves and mammoths.",
+      "caveats": "Say 'tens of thousands of years' or 'about 38,000 years' at most; do not say 50,000.",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/quaternary/labrea.php",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "Ice-age fossils including saber-toothed cats and dire wolves; dating of the deposits."
+        },
+        {
+          "url": "https://www.britannica.com/place/La-Brea-Tar-Pits",
+          "publisher": "Britannica",
+          "supports": "Fossils of ice-age animals from tens of thousands of years ago."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "The asphalt is still seeping today; the Smithsonian reports up to about a dozen gallons a day bubbling up.",
+      "sources": [
+        {
+          "url": "https://www.smithsonianmag.com/travel/evotourism/La-Brea-Tar-Pits-California.html",
+          "publisher": "Smithsonian Magazine",
+          "supports": "As many as a dozen gallons of asphalt per day can bubble to the surface."
+        },
+        {
+          "url": "https://cmgds.marine.usgs.gov/data/walrus/seeps/la_brea.html",
+          "publisher": "USGS",
+          "supports": "La Brea seeps remain active."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "No dinosaurs were found at La Brea; the fossils are ice-age animals.",
+    "Do not say the pits are 50,000 years old.",
+    "No gore: describe animals as getting stuck, not suffering."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

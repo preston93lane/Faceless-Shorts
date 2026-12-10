@@ -1,0 +1,94 @@
+{
+  "topic": "San Francisco Bay used to be a river valley",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "San Francisco Bay is a drowned river valley: it formed as rising sea level after the last ice age flooded a valley that rivers had cut.",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/education/calandscape/session5/sealevel2.html",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "San Francisco Bay is a drowned river valley formed by rising sea level since the last ice age."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/what-do-ice-ages-have-to-do-with-san-francisco-bay.htm",
+          "publisher": "National Park Service",
+          "supports": "Ice ages and changing sea level made and unmade San Francisco Bay."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "About 20,000 years ago, at the height of the last ice age, so much water was locked in ice sheets that sea level was roughly 400 feet (about 120 m) lower, and the coastline lay out near the Farallon Islands, about 27 miles past the Golden Gate.",
+      "sayItLike": "You could have walked from where San Francisco is to the Farallon Islands.",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/education/calandscape/session5/sealevel2.html",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "Sea level was much lower 20,000 years ago; the shoreline was near the Farallones."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/what-do-ice-ages-have-to-do-with-san-francisco-bay.htm",
+          "publisher": "National Park Service",
+          "supports": "During the last ice age the coast was out past the Golden Gate near the Farallon Islands."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Back then, the Sacramento and San Joaquin rivers flowed through the area that is now the bay and out through the Golden Gate gap, across dry land to the distant coast.",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/education/calandscape/session5/sealevel2.html",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "The river ran through the valley and out the Golden Gate to the ice-age shore."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/what-do-ice-ages-have-to-do-with-san-francisco-bay.htm",
+          "publisher": "National Park Service",
+          "supports": "A river valley ran through the Golden Gate during low sea level."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "As the ice melted, the sea rose and flooded back in through the Golden Gate; the modern bay began filling roughly 10,000 to 8,000 years ago.",
+      "caveats": "Give the timing as approximate ('about 10,000 years ago').",
+      "sources": [
+        {
+          "url": "https://ucmp.berkeley.edu/education/calandscape/session5/sealevel2.html",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "Rising sea level re-flooded the valley, forming the estuary."
+        },
+        {
+          "url": "https://www.nps.gov/places/000/what-do-ice-ages-have-to-do-with-san-francisco-bay.htm",
+          "publisher": "National Park Service",
+          "supports": "Sea re-entered through the Golden Gate after the last ice age."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "This has happened many times: the bay has filled during warm periods and drained during ice ages over and over for hundreds of thousands of years.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/places/000/what-do-ice-ages-have-to-do-with-san-francisco-bay.htm",
+          "publisher": "National Park Service",
+          "supports": "The bay has come and gone with ice age cycles."
+        },
+        {
+          "url": "https://ucmp.berkeley.edu/education/calandscape/session5/sealevel2.html",
+          "publisher": "UC Museum of Paleontology (Berkeley)",
+          "supports": "Sea level rose and fell repeatedly with glaciations."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say the bay was carved by a glacier.",
+    "Do not give a single exact year for the first flooding."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

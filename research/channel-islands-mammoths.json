@@ -1,0 +1,94 @@
+{
+  "topic": "How California's Channel Islands got pygmy mammoths",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "During the last ice age, sea level was hundreds of feet lower (about 300 ft at the low point), and the four northern Channel Islands (San Miguel, Santa Rosa, Santa Cruz and Anacapa) were joined as one big island called Santarosae.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/chis/learn/historyculture/pygmymammoth.htm",
+          "publisher": "National Park Service",
+          "supports": "The northern islands were joined as the superisland Santarosae when sea level was lower."
+        },
+        {
+          "url": "https://www.scientificamerican.com/blog/laelaps/the-making-of-california-s-mini-mammoths/",
+          "publisher": "Scientific American",
+          "supports": "Santarosae: one large island during the ice age."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "At its closest, Santarosae was only about 6 miles from the mainland, and Columbian mammoths swam across to it; elephants are strong swimmers.",
+      "sayItLike": "Mammoths swam about 6 miles out to sea to get there.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/chis/learn/historyculture/pygmymammoth.htm",
+          "publisher": "National Park Service",
+          "supports": "Santarosae was about 6 miles from the mainland; mammoths swam over."
+        },
+        {
+          "url": "https://www.livescience.com/48393-pygmy-mammoths-channel-islands.html",
+          "publisher": "Live Science",
+          "supports": "Mammoths swam to the Channel Islands."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Isolated on the island, the mammoths evolved to be much smaller, becoming the pygmy mammoth (Mammuthus exilis), roughly 5 to 6 feet tall at the shoulder.",
+      "caveats": "Say 'about as tall as an adult person' or 'roughly 5 to 6 feet'; heights vary by specimen.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/chis/learn/historyculture/pygmymammoth.htm",
+          "publisher": "National Park Service",
+          "supports": "Pygmy mammoths descended from Columbian mammoths and became dwarfed on the islands."
+        },
+        {
+          "url": "https://www.livescience.com/48393-pygmy-mammoths-channel-islands.html",
+          "publisher": "Live Science",
+          "supports": "The 1994 skeleton stood about 5.5 feet tall."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "In 1994, scientists found the most complete pygmy mammoth skeleton known on Santa Rosa Island; it was about 13,000 years old.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/chis/learn/historyculture/pygmymammoth.htm",
+          "publisher": "National Park Service",
+          "supports": "In 1994 paleontologists found a pygmy mammoth on Santa Rosa Island, the most complete of its kind."
+        },
+        {
+          "url": "https://www.livescience.com/48393-pygmy-mammoths-channel-islands.html",
+          "publisher": "Live Science",
+          "supports": "The 1994 skeleton is nearly 13,000 years old."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "When the ice age ended and the sea rose, Santarosae was split into the separate islands we see today.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/chis/learn/historyculture/pygmymammoth.htm",
+          "publisher": "National Park Service",
+          "supports": "Rising seas divided Santarosae into today's islands."
+        },
+        {
+          "url": "https://www.scientificamerican.com/blog/laelaps/the-making-of-california-s-mini-mammoths/",
+          "publisher": "Scientific American",
+          "supports": "Sea level rise broke up the superisland."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not give a single exact date for when mammoths first swam over; estimates range from tens of thousands to over 150,000 years ago.",
+    "Do not say pygmy mammoths were the size of a dog."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

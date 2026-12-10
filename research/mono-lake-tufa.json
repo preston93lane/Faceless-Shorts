@@ -1,0 +1,98 @@
+{
+  "topic": "How Mono Lake's tufa towers grew underwater",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "Mono Lake's tufa towers formed underwater where springs carrying calcium bubbled up into lake water rich in carbonate; the two combined into calcium carbonate (the same mineral as limestone), which built up into towers around the springs.",
+      "sayItLike": "Springs underwater mixed with the salty lake water and made limestone, one layer at a time.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/volcanoes/long-valley-caldera/long-valley-caldera-field-guide-mono-lake",
+          "publisher": "USGS",
+          "supports": "Tufa forms where calcium-bearing spring water mixes with carbonate-rich lake water."
+        },
+        {
+          "url": "https://www.conservation.ca.gov/cgs/documents/publications/special-reports/sr_230-geogems-notes-lr/CGS_SR230_MonoLakeTufa_SNR_lr.pdf",
+          "publisher": "California Geological Survey",
+          "supports": "GeoGem note: tufa towers are calcium carbonate deposited where springs enter the lake."
+        },
+        {
+          "url": "https://www.livescience.com/16018-tufa-towers-mono-lake-california.html",
+          "publisher": "Live Science",
+          "supports": "Calcium from springs reacts with carbonates in the lake water to form tufa."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "The towers grew slowly, over decades to centuries, all hidden under the lake surface.",
+      "sources": [
+        {
+          "url": "https://www.conservation.ca.gov/cgs/documents/publications/special-reports/sr_230-geogems-notes-lr/CGS_SR230_MonoLakeTufa_SNR_lr.pdf",
+          "publisher": "California Geological Survey",
+          "supports": "Tufa towers built up over long periods underwater."
+        },
+        {
+          "url": "https://www.livescience.com/16018-tufa-towers-mono-lake-california.html",
+          "publisher": "Live Science",
+          "supports": "Towers grew for decades to centuries."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "The towers became visible after Los Angeles began diverting streams that fed Mono Lake in 1941; the lake level dropped and exposed them.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/volcanoes/long-valley-caldera/long-valley-caldera-field-guide-mono-lake",
+          "publisher": "USGS",
+          "supports": "Water diversions starting in 1941 lowered the lake and exposed tufa."
+        },
+        {
+          "url": "https://www.livescience.com/16018-tufa-towers-mono-lake-california.html",
+          "publisher": "Live Science",
+          "supports": "Tufa towers exposed as the lake level fell after LA diversions began."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "Mono Lake has no outlet, so water leaves only by evaporation and minerals build up; it is very salty and alkaline.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/volcanoes/long-valley-caldera/long-valley-caldera-field-guide-mono-lake",
+          "publisher": "USGS",
+          "supports": "Mono Lake is a closed basin; salty, alkaline water."
+        },
+        {
+          "url": "https://www.livescience.com/16018-tufa-towers-mono-lake-california.html",
+          "publisher": "Live Science",
+          "supports": "Mono Lake is highly saline and alkaline with no outlet."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "Tufa is still forming today wherever springs enter the lake underwater.",
+      "sources": [
+        {
+          "url": "https://www.conservation.ca.gov/cgs/documents/publications/special-reports/sr_230-geogems-notes-lr/CGS_SR230_MonoLakeTufa_SNR_lr.pdf",
+          "publisher": "California Geological Survey",
+          "supports": "Tufa continues to form at underwater springs."
+        },
+        {
+          "url": "https://www.livescience.com/16018-tufa-towers-mono-lake-california.html",
+          "publisher": "Live Science",
+          "supports": "Tufa formation is ongoing."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say the towers are volcanic or that they grew in air.",
+    "Keep any mention of the water dispute neutral and factual."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

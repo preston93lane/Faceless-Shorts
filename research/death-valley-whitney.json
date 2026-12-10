@@ -1,0 +1,106 @@
+{
+  "topic": "How Death Valley became the lowest place in North America",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "Badwater Basin in Death Valley is 282 feet below sea level, the lowest point in North America.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/places/badwater-basin.htm",
+          "publisher": "National Park Service",
+          "supports": "Badwater Basin is 282 feet below sea level, the lowest point in North America."
+        },
+        {
+          "url": "https://www.britannica.com/place/Badwater-Basin",
+          "publisher": "Britannica",
+          "supports": "Badwater Basin, lowest point in North America, about 282 feet below sea level."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "Mount Whitney is the highest point in the contiguous (lower 48) United States, about 14,500 feet above sea level (14,505 ft in current surveys).",
+      "caveats": "Older surveys give 14,494 ft; 'about 14,500 feet' covers both.",
+      "sources": [
+        {
+          "url": "https://www.jpl.nasa.gov/images/pia14895-nasas-terra-spacecraft-views-mt-whitney-the-highest-point-in-the-contiguous-united-states/",
+          "publisher": "NASA JPL",
+          "supports": "Mt. Whitney, highest point in the contiguous United States, 14,505 feet."
+        },
+        {
+          "url": "https://www.britannica.com/place/Mount-Whitney",
+          "publisher": "Britannica",
+          "supports": "Highest peak in the 48 conterminous U.S. states (older survey figure 14,494 ft)."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Mount Whitney and Badwater Basin are less than 100 miles apart (about 85 miles in a straight line), both in Inyo County, California.",
+      "sayItLike": "The highest and lowest points in the lower 48 are less than 100 miles apart.",
+      "sources": [
+        {
+          "url": "https://www.britannica.com/one-good-fact/the-continental-uss-high-point-and-low-point-have-what-geographical-quirk",
+          "publisher": "Britannica",
+          "supports": "The contiguous US high point and low point are close together, both in California."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "Death Valley formed because the Earth's crust there has been stretching for millions of years; as it stretches, blocks break along faults, the valley floor drops and the mountains beside it rise.",
+      "sayItLike": "The ground here is being slowly pulled apart, so the valley floor sinks while the mountains next to it rise.",
+      "sources": [
+        {
+          "url": "https://nps.gov/deva/learn/nature/faults.htm",
+          "publisher": "National Park Service",
+          "supports": "Crust in the Death Valley region has extended, causing mountains to rise and valleys to sink along faults."
+        },
+        {
+          "url": "https://courses.ems.psu.edu/geosc10/node/1810",
+          "publisher": "Penn State (Geosc 10)",
+          "supports": "The valley floor is a block that has dropped between the mountains as the crust pulls apart."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "The valley floor is still sinking today along the fault at the base of the Black Mountains; fresh fault scarps near Badwater show it, and large earthquakes drop the basin further.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/deva/learn/nature/geology.htm",
+          "publisher": "National Park Service",
+          "supports": "Subsidence along the Black Mountains fault continues today; fresh fault scarps near Badwater."
+        },
+        {
+          "url": "https://pages.uoregon.edu/millerm/DVactive.html",
+          "publisher": "University of Oregon",
+          "supports": "The Black Mountains are currently rising relative to the floor of Death Valley."
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "fact": "This stretching is part of the Basin and Range region of the American Southwest, where pulled-apart crust makes a pattern of long mountain ranges separated by flat valleys.",
+      "sources": [
+        {
+          "url": "https://amnh.org/explore/videos/earth-and-climate/basin-range-province-american-southwest",
+          "publisher": "American Museum of Natural History",
+          "supports": "Basin and Range: stretching crust forms alternating ranges and basins."
+        },
+        {
+          "url": "https://www.nps.gov/deva/learn/nature/geology.htm",
+          "publisher": "National Park Service",
+          "supports": "Mountain-building in this region formed the Basin and Range province."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say Badwater is the lowest point in the world or the Western Hemisphere; it is the lowest in North America.",
+    "Do not say Death Valley was carved by a river or glacier; it is a dropped block between faults."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

@@ -1,0 +1,99 @@
+{
+  "topic": "The Salton Sea: California's biggest lake was an accident",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "The modern Salton Sea formed in 1905, when floodwaters of the Colorado River broke through an irrigation canal's headgate and poured uncontrolled into the Salton Sink, a desert basin.",
+      "sayItLike": "In 1905, the Colorado River broke out of a farm canal and flooded a desert valley.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/media/images/looking-south-salton-sea",
+          "publisher": "USGS",
+          "supports": "Most recently formed in 1905 when the Colorado River broke through an irrigation canal."
+        },
+        {
+          "url": "https://www.britannica.com/place/Salton-Sea",
+          "publisher": "Britannica",
+          "supports": "Formed 1905-07 when Colorado River floodwaters broke through irrigation works into the Salton Sink."
+        },
+        {
+          "url": "https://resources.ca.gov/docs/salton_sea/Salton_Sea_Chronology_(Prehistory-2015).pdf",
+          "publisher": "California Natural Resources Agency",
+          "supports": "Chronology: 1905 breach of the canal heading; river flows into the Salton Sink."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "The river kept flowing into the basin for about two years, until crews from the Southern Pacific Railroad closed the breach in February 1907.",
+      "sources": [
+        {
+          "url": "https://resources.ca.gov/docs/salton_sea/Salton_Sea_Chronology_(Prehistory-2015).pdf",
+          "publisher": "California Natural Resources Agency",
+          "supports": "Breach closed in February 1907."
+        },
+        {
+          "url": "https://www.britannica.com/place/Salton-Sea",
+          "publisher": "Britannica",
+          "supports": "Flooding continued until 1907, when the breach was closed."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "The Salton Sink lies below sea level, so the water had nowhere to drain and pooled into a large lake.",
+      "sources": [
+        {
+          "url": "https://www.britannica.com/place/Salton-Sea",
+          "publisher": "Britannica",
+          "supports": "The Salton Sink is a below-sea-level basin."
+        },
+        {
+          "url": "https://www.usgs.gov/media/images/looking-south-salton-sea",
+          "publisher": "USGS",
+          "supports": "The Salton Sea occupies a below-sea-level basin in the Salton Trough."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "The Salton Sea is the largest lake in California by surface area.",
+      "caveats": "Largest by surface area; Lake Tahoe holds far more water and is partly in Nevada.",
+      "sources": [
+        {
+          "url": "https://www.britannica.com/place/Salton-Sea",
+          "publisher": "Britannica",
+          "supports": "Largest lake in California."
+        },
+        {
+          "url": "https://resources.ca.gov/docs/salton_sea/Salton_Sea_Chronology_(Prehistory-2015).pdf",
+          "publisher": "California Natural Resources Agency",
+          "supports": "California's largest inland body of water."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "It was not the first lake there: the Colorado River has flooded the same basin many times in the past, forming ancient lakes such as Lake Cahuilla that later dried up.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/media/images/looking-south-salton-sea",
+          "publisher": "USGS",
+          "supports": "The basin has filled and dried repeatedly from Colorado River flooding."
+        },
+        {
+          "url": "https://resources.ca.gov/docs/salton_sea/Salton_Sea_Chronology_(Prehistory-2015).pdf",
+          "publisher": "California Natural Resources Agency",
+          "supports": "Prehistoric Lake Cahuilla filled the basin several times."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say someone flooded it on purpose.",
+    "Keep any mention of today's shrinking lake, dust or fish die-offs calm and factual."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

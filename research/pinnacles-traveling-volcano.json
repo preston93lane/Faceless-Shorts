@@ -1,0 +1,78 @@
+{
+  "topic": "The volcano that traveled 195 miles: Pinnacles National Park",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "Pinnacles National Park's rocks come from volcanic eruptions about 23 million years ago (USGS: about 23.5 million) near present-day Lancaster, in what geologists call the Neenach volcanic field.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/observatories/calvo/news/story-faulted-field-how-pinnacles-ended-almost-200-miles-north-its",
+          "publisher": "USGS California Volcano Observatory",
+          "supports": "Pinnacles rocks erupted around 23.5 million years ago as part of the Neenach volcanic field."
+        },
+        {
+          "url": "https://www.nps.gov/pinn/learn/nature/geology.htm",
+          "publisher": "National Park Service",
+          "supports": "Pinnacles formed from volcanic activity about 23 million years ago."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "The San Andreas Fault split that volcanic field in two; the part west of the fault was carried northwest about 195 miles (314 km) to where Pinnacles is today, while the rest is still near Lancaster.",
+      "sayItLike": "Half the volcano stayed near LA. The other half rode the San Andreas almost 200 miles north.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/pinn/learn/nature/faults.htm",
+          "publisher": "National Park Service",
+          "supports": "Source area about 195 miles (314 km) southeast of the park, near Lancaster."
+        },
+        {
+          "url": "https://www.usgs.gov/observatories/calvo/news/story-faulted-field-how-pinnacles-ended-almost-200-miles-north-its",
+          "publisher": "USGS California Volcano Observatory",
+          "supports": "The San Andreas dragged most of the Pinnacles volcanic rocks northward on its west side."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Averaged over about 23 million years, 195 miles of movement works out to well under an inch per year (195 mi ≈ 12.4 million inches ÷ 23 million years ≈ 0.5 inch per year).",
+      "caveats": "Simple average; real motion came in jerks during earthquakes.",
+      "sources": [
+        {
+          "url": "https://www.nps.gov/articles/nps-geodiversity-atlas-pinnacles-national-monument-california.htm",
+          "publisher": "National Park Service Geodiversity Atlas",
+          "supports": "Offset of about 315 km (196 mi) along the San Andreas since the eruptions."
+        },
+        {
+          "url": "https://www.usgs.gov/media/images/neenach-volcanic-field",
+          "publisher": "USGS",
+          "supports": "Neenach volcanic field, the matching half near Lancaster."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "The park's famous spires, towers and talus caves are weathered volcanic breccia (rhyolite rock fragments) that erosion has sculpted over millions of years.",
+      "sources": [
+        {
+          "url": "https://www.usgs.gov/media/images/pinnacles-volcanic-breccia-pinnacles-national-park",
+          "publisher": "USGS",
+          "supports": "Weathered rhyolite breccias form the spires, towers and caves of Pinnacles."
+        },
+        {
+          "url": "https://www.nps.gov/pinn/learn/nature/geology.htm",
+          "publisher": "National Park Service",
+          "supports": "High Peaks: eroded volcanic rock forms the spires."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not say the volcano is still active.",
+    "Do not say the volcano moved in one piece or quickly."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}

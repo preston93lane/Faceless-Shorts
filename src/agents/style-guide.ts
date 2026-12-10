@@ -47,4 +47,4 @@ Disasters, disease, predators, extinction and historical deaths are fine when to
 Paper Cutout: saturated craft-paper shapes with white cut edges and soft shadows. Calm motion: describe ONE thing that moves per beat; everything else is still. Think diagrams, cross-sections, scale comparisons, counters and simple characters (no realistic people, no real brands or logos).
 
 # Series badges
-WHAT IF? (hypotheticals), HOW IT WORKS, ANIMAL SUPERPOWERS, YOUR AMAZING BODY (the human body), WILD BIOLOGY (mind-blowing biochemistry and life science: cells, molecules, microbes, plants, DNA), SPACE & SCALE, MYTH BUSTED.`;
+WHAT IF? (hypotheticals), HOW IT WORKS, ANIMAL SUPERPOWERS, YOUR AMAZING BODY (the human body), WILD BIOLOGY (mind-blowing biochemistry and life science: cells, molecules, microbes, plants, DNA), SPACE & SCALE, HOW IT FORMED (geology and geography: how famous places and landforms were made), MYTH BUSTED.`;

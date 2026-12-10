@@ -1,0 +1,95 @@
+{
+  "topic": "How Lake Tahoe formed",
+  "series": "HOW IT FORMED",
+  "researchedOn": "2026-12-10",
+  "facts": [
+    {
+      "id": "f1",
+      "fact": "Lake Tahoe sits in a basin made by faulting: a block of land dropped down between the rising Sierra Nevada on the west and the Carson Range on the east.",
+      "sources": [
+        {
+          "url": "https://www.fs.usda.gov/r05/laketahoebasin/natural-resources/geology",
+          "publisher": "US Forest Service",
+          "supports": "The Tahoe basin formed by faulting, with the basin dropping between uplifted ranges."
+        },
+        {
+          "url": "https://www.conservation.ca.gov/cgs/Documents/Publications/Regional-Geologic-Maps/RGM_004/RGM_004_TahoeBasin_2005_Pamphlet.pdf",
+          "publisher": "California Geological Survey",
+          "supports": "Tahoe Basin geologic map pamphlet: fault-bounded basin between the Sierra and Carson Range."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "fact": "Lava flows from the Mount Pluto volcanic area on the north side dammed the basin's outlet, helping the lake rise higher; USGS work describes volcanism there roughly 2.3 to 0.94 million years ago.",
+      "sources": [
+        {
+          "url": "https://www.fs.usda.gov/r05/laketahoebasin/recreation/geologic-wonders",
+          "publisher": "US Forest Service",
+          "supports": "Volcanic flows from Mount Pluto dammed the north end of the basin."
+        },
+        {
+          "url": "https://www.usgs.gov/publications/pleistocene-volcanism-and-shifting-shorelines-lake-tahoe-california",
+          "publisher": "USGS",
+          "supports": "Pleistocene volcanism near Mount Pluto dammed Lake Tahoe's outlet and shifted its shorelines."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "fact": "Later, ice-age glaciers carved Emerald Bay and Fallen Leaf Lake on the southwest side of the basin.",
+      "sources": [
+        {
+          "url": "https://www.fs.usda.gov/r05/laketahoebasin/recreation/geologic-wonders",
+          "publisher": "US Forest Service",
+          "supports": "Glaciers carved Emerald Bay and Fallen Leaf Lake."
+        },
+        {
+          "url": "https://www.conservation.ca.gov/cgs/Documents/Publications/Regional-Geologic-Maps/RGM_004/RGM_004_TahoeBasin_2005_Pamphlet.pdf",
+          "publisher": "California Geological Survey",
+          "supports": "Glacial deposits and moraines around Emerald Bay and Fallen Leaf Lake."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "fact": "Lake Tahoe is about 1,645 feet deep at its deepest point, one of the deepest lakes in the United States.",
+      "sayItLike": "more than 1,600 feet deep",
+      "caveats": "Say 'one of the deepest', not 'the deepest'; Crater Lake in Oregon is deeper.",
+      "sources": [
+        {
+          "url": "https://tahoe.ucdavis.edu/all-about-tahoe",
+          "publisher": "UC Davis Tahoe Environmental Research Center",
+          "supports": "Maximum depth about 1,645 feet."
+        },
+        {
+          "url": "https://www.fs.usda.gov/r05/laketahoebasin/about-area",
+          "publisher": "US Forest Service",
+          "supports": "Gives Tahoe's maximum depth and notes it is among the deepest US lakes."
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "fact": "Lake Tahoe holds roughly 37 to 40 trillion gallons of water, enough to cover the whole state of California about 14 inches deep if California were flat.",
+      "caveats": "Hypothetical comparison; say 'about 14 inches' and 'if California were flat'.",
+      "sources": [
+        {
+          "url": "https://www.fs.usda.gov/r05/laketahoebasin/about-area",
+          "publisher": "US Forest Service",
+          "supports": "Enough water to cover California to a depth of about 14 inches."
+        },
+        {
+          "url": "https://tahoe.ucdavis.edu/sites/g/files/dgvnsk4286/files/inline-files/3_AboutTahoe_2022_0.pdf",
+          "publisher": "UC Davis TERC, State of the Lake 2022",
+          "supports": "Volume about 40 trillion gallons."
+        }
+      ]
+    }
+  ],
+  "avoid": [
+    "Do not call Lake Tahoe a volcanic crater or caldera.",
+    "Do not call it the deepest lake in the US."
+  ],
+  "notes": "Researched 2026-12-10 from web search results (pages were not opened directly from this environment). The 'supports' lines paraphrase what each page covers per the search results; they are not verbatim quotes."
+}
