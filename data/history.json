@@ -97,23 +97,6 @@
     ]
   },
   {
-    "id": "how-lake-tahoe-formed",
-    "title": "How Lake Tahoe Formed: A Giant Block of Land Dropped",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "compare",
-      "hero",
-      "fact",
-      "list",
-      "hero",
-      "big-number",
-      "progress",
-      "hero"
-    ]
-  },
-  {
     "id": "salton-sea-accident-lake",
     "title": "California's Biggest Lake Was Created by a Mistake",
     "series": "HOW IT FORMED",
@@ -260,6 +243,23 @@
       "fact",
       "big-number",
       "list",
+      "hero"
+    ]
+  },
+  {
+    "id": "how-lake-tahoe-formed",
+    "title": "How Lake Tahoe Formed: A Giant Block of Land Dropped",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "compare",
+      "hero",
+      "fact",
+      "list",
+      "hero",
+      "big-number",
+      "progress",
       "hero"
     ]
   }
