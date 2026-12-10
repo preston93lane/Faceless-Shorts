@@ -97,23 +97,6 @@
     ]
   },
   {
-    "id": "san-francisco-bay-river-valley",
-    "title": "San Francisco Bay Was Once a River Valley You Could Walk",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "hero",
-      "compare",
-      "big-number",
-      "progress",
-      "fact",
-      "big-number",
-      "list",
-      "hero"
-    ]
-  },
-  {
     "id": "how-lake-tahoe-formed",
     "title": "How Lake Tahoe Formed: A Giant Block of Land Dropped",
     "series": "HOW IT FORMED",
@@ -260,6 +243,23 @@
       "fact",
       "list",
       "count",
+      "hero"
+    ]
+  },
+  {
+    "id": "san-francisco-bay-river-valley",
+    "title": "San Francisco Bay Was Once a River Valley You Could Walk",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "hero",
+      "compare",
+      "big-number",
+      "progress",
+      "fact",
+      "big-number",
+      "list",
       "hero"
     ]
   }
