@@ -303,6 +303,14 @@
     "seed": 87731048,
     "createdAt": "2026-11-27"
   },
+  "tahoe-lake": {
+    "key": "tahoe-lake",
+    "description": "A deep blue oval lake surrounded by a ring of dark green pine-covered slopes and gray granite peaks, seen at an angle from above. Plain transparent background, no text.",
+    "file": "assets/library/tahoe-lake.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 290768503,
+    "createdAt": "2026-12-10"
+  },
   "tall-mountain-block": {
     "key": "tall-mountain-block",
     "description": "A paper-cutout mountain range in layered brown and rust tones, with a tall blocky massif on the front, a steep straight vertical cliff face on one side, and a broad, long, gently sloping flat-topped summit, with a few lighter tan ridge lines running along it, set on a white border.",
@@ -341,6 +349,14 @@
     "file": "assets/library/tufa-tower.png",
     "model": "fal-ai/flux/dev",
     "seed": 133732630,
+    "createdAt": "2026-12-10"
+  },
+  "volcano": {
+    "key": "volcano",
+    "description": "A cone-shaped volcano in brown and gray layers with a round crater at the top and no smoke. Plain transparent background, no text.",
+    "file": "assets/library/volcano.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 503571177,
     "createdAt": "2026-12-10"
   }
 }
