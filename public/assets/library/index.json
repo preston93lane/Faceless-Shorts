@@ -15,6 +15,14 @@
     "seed": 938777018,
     "createdAt": "2026-11-27"
   },
+  "asphalt-pool": {
+    "key": "asphalt-pool",
+    "description": "A round shallow pool of glossy thick black liquid with three round bubbles on its surface, ringed by a rim of tan dirt, seen from a low angle. Plain transparent background, no text.",
+    "file": "assets/library/asphalt-pool.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 619412801,
+    "createdAt": "2026-12-10"
+  },
   "astronaut": {
     "key": "astronaut",
     "description": "Flat paper-cutout illustration of an adult astronaut floating with arms and legs gently spread, built entirely from flat layered pieces of cut colored paper (white, light gray, pale gold) with visible cut paper edges and slight drop shadows between layers, like a collage, not 3D and not shiny. Realistic adult proportions: the helmet is small relative to the body (about one-seventh of total height), with long slim arms and long legs. Plain white spacesuit made of simple flat paper shapes, with two or three light gray paper strips as folds at the elbows and knees. Round white helmet with a flat pale-gold paper visor that hides the face. A plain rectangular light gray backpack shape peeks out behind the shoulders. Simple white mitten-shaped gloves and white boots. The chest is completely plain: no control box, no buttons, no badges, no patches, no emblems, no flags, no logos, no writing. Surrounded by a thick white sticker border on a plain background.",
@@ -87,6 +95,14 @@
     "seed": 27589384,
     "createdAt": "2026-11-27"
   },
+  "gallon-jug": {
+    "key": "gallon-jug",
+    "description": "A plain translucent white plastic gallon jug with a small loop handle and a white screw cap. Plain transparent background, no text.",
+    "file": "assets/library/gallon-jug.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 898727394,
+    "createdAt": "2026-12-10"
+  },
   "glass-block": {
     "key": "glass-block",
     "description": "A clear glossy glass cube with smooth rounded edges, pale blue-tinted transparent sides and bright white shine highlights on the corners",
@@ -119,6 +135,14 @@
     "seed": 552596563,
     "createdAt": "2026-12-10"
   },
+  "mammoth": {
+    "key": "mammoth",
+    "description": "A mammoth with shaggy reddish-brown hair, long curved white tusks, a long trunk, small ears and a sloping back, standing calmly, side view. Plain transparent background, no text.",
+    "file": "assets/library/mammoth.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 364327708,
+    "createdAt": "2026-12-10"
+  },
   "measuring-tape": {
     "key": "measuring-tape",
     "description": "A yellow cloth measuring tape partly unrolled in a gentle curve, with evenly spaced thin black tick marks along its edge and no numbers, ending in a small metal tip. Paper-cutout style with a white sticker border, plain background, no text.",
@@ -143,6 +167,14 @@
     "seed": 55469795,
     "createdAt": "2026-11-27"
   },
+  "oil-drop": {
+    "key": "oil-drop",
+    "description": "A single glossy black teardrop with a warm amber-brown highlight on one side. Plain transparent background, no text.",
+    "file": "assets/library/oil-drop.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 587952623,
+    "createdAt": "2026-12-10"
+  },
   "protein-blob": {
     "key": "protein-blob",
     "description": "A single compact, rounded, lumpy blob made of several twisted ribbon loops folded tightly together in purple, teal and orange. The overall outline is irregular and roughly round, with no points, petals or radial symmetry. It looks soft and squishy, in paper-cutout style with a white sticker border.",
@@ -166,6 +198,14 @@
     "model": "fal-ai/flux/dev",
     "seed": 559588166,
     "createdAt": "2026-11-27"
+  },
+  "saber-tooth-cat": {
+    "key": "saber-tooth-cat",
+    "description": "A sturdy prehistoric big cat in tan and light brown with two long curved white upper fangs, a short stubby tail and thick legs, standing calmly, side view. Plain transparent background, no text.",
+    "file": "assets/library/saber-tooth-cat.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 418236449,
+    "createdAt": "2026-12-10"
   },
   "small-flag": {
     "key": "small-flag",
