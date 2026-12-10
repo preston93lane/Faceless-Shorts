@@ -307,17 +307,18 @@ const Compare: React.FC<SceneProps> = ({ dur, props = {} }) => {
           {a?.label}
         </Card>
       </Piece>
-      <Piece seed="cmp-vs" x={540} y={stacked ? 690 : 680} at={second} shadow={false}>
-        <Card size={50} bg={t.colors.accent2} color={t.colors.paperWhite}>
-          {str(props.joiner, "vs")}
-        </Card>
-      </Piece>
       <Piece seed="cmp-b" x={pos[1].x} y={pos[1].y} at={second} from={stacked ? "down" : "right"}>
         <Cutout image={b} size={size} />
       </Piece>
       <Piece seed="cmp-bl" x={pos[1].lx} y={pos[1].ly} at={second + 4} rotate={1.5}>
         <Card size={52} maxWidth={470}>
           {b?.label}
+        </Card>
+      </Piece>
+      {/* The joiner chip goes last so the second picture never covers it. */}
+      <Piece seed="cmp-vs" x={540} y={stacked ? 690 : 680} at={second} shadow={false}>
+        <Card size={50} bg={t.colors.accent2} color={t.colors.paperWhite}>
+          {str(props.joiner, "vs")}
         </Card>
       </Piece>
     </Shot>
