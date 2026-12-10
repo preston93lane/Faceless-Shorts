@@ -287,6 +287,14 @@
     "seed": 204421548,
     "createdAt": "2026-12-10"
   },
+  "saber-tooth-cat": {
+    "key": "saber-tooth-cat",
+    "description": "A saber-toothed cat: a stocky, muscular big cat like a short-tailed lion with tan fur, standing side view with its mouth closed and two very long curved white upper fangs hanging down well below its chin like daggers. Short bobbed tail, thick front legs, calm pose. Plain transparent background, no text.",
+    "file": "assets/library/saber-tooth-cat.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 218163574,
+    "createdAt": "2026-12-10"
+  },
   "salton-lake": {
     "key": "salton-lake",
     "description": "A wide flat light blue lake lying in a sandy tan desert basin, with low brown mountains along the far edge, seen at an angle from above. Plain transparent background, no text.",
@@ -401,10 +409,10 @@
   },
   "tufa-tower": {
     "key": "tufa-tower",
-    "description": "One single rough natural rock column in pale cream and light gray, irregular and knobby all over with holes and bumps like coral or a dripped sandcastle, slightly wider at the base, uneven rounded top. It is one solid continuous column, not stacked stones or pebbles. Plain transparent background, no text.",
+    "description": "A cluster of three tall lumpy beige rock spires of different heights, like dripped sand castles, standing in a shallow lake",
     "file": "assets/library/tufa-tower.png",
     "model": "fal-ai/flux/dev",
-    "seed": 291204880,
+    "seed": 8919,
     "createdAt": "2026-12-10"
   },
   "two-plates": {
