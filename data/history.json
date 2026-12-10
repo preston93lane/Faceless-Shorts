@@ -147,22 +147,6 @@
     ]
   },
   {
-    "id": "yosemite-valley-half-dome-formation",
-    "title": "How Did Yosemite Valley and Half Dome Really Form?",
-    "series": "HOW IT FORMED",
-    "date": "2026-12-10",
-    "templates": [
-      "title",
-      "compare",
-      "progress",
-      "compare",
-      "fact",
-      "hero",
-      "list",
-      "hero"
-    ]
-  },
-  {
     "id": "death-valley-lowest-place",
     "title": "How Death Valley Became the Lowest Place in North America",
     "series": "HOW IT FORMED",
@@ -261,6 +245,22 @@
       "scale",
       "hero",
       "fact"
+    ]
+  },
+  {
+    "id": "yosemite-valley-half-dome-formation",
+    "title": "How Did Yosemite Valley and Half Dome Really Form?",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "compare",
+      "progress",
+      "compare",
+      "fact",
+      "hero",
+      "list",
+      "hero"
     ]
   }
 ]
