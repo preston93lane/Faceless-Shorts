@@ -33,10 +33,10 @@
   },
   "brown-land-slab": {
     "key": "brown-land-slab",
-    "description": "A thick flat rectangular slab of brown layered paper ground, with a tan top and darker brown stripes along its side.",
+    "description": "A thick flat rectangular block of ground in paper-cutout style with a smooth tan top face and a straight-sided front with evenly spaced horizontal dark brown and tan stripes, clean edges, seen at a slight angle.",
     "file": "assets/library/brown-land-slab.png",
     "model": "fal-ai/flux/dev",
-    "seed": 592831301,
+    "seed": 46724494,
     "createdAt": "2026-12-10"
   },
   "city-skyline": {
@@ -57,10 +57,10 @@
   },
   "desert-valley-flag": {
     "key": "desert-valley-flag",
-    "description": "A flat wide slab of tan and orange desert ground with a shallow dip in the middle, a wavy blue line of paper across the top, and a small red flag on a thin pole standing in the dip.",
+    "description": "A wide flat slab of layered tan and orange paper desert ground with a clear shallow dip in the middle, a straight horizontal thin blue paper strip marking sea level across the top at a higher height than the dip, and a small red flag on a thin brown pole standing at the bottom of the dip. Plain transparent background with no white blotches.",
     "file": "assets/library/desert-valley-flag.png",
     "model": "fal-ai/flux/dev",
-    "seed": 316618937,
+    "seed": 861308361,
     "createdAt": "2026-12-10"
   },
   "earth": {
@@ -217,10 +217,10 @@
   },
   "tall-mountain-block": {
     "key": "tall-mountain-block",
-    "description": "A tall, blocky mountain in layered brown and rust paper with a flat sloped top and a few lighter ridges.",
+    "description": "A paper-cutout mountain range in layered brown and rust tones, with a tall blocky massif on the front, a steep straight vertical cliff face on one side, and a broad, long, gently sloping flat-topped summit, with a few lighter tan ridge lines running along it, set on a white border.",
     "file": "assets/library/tall-mountain-block.png",
     "model": "fal-ai/flux/dev",
-    "seed": 652450312,
+    "seed": 660493623,
     "createdAt": "2026-12-10"
   },
   "tardigrade": {
