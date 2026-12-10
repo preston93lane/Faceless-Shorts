@@ -31,6 +31,14 @@
     "seed": 446673809,
     "createdAt": "2026-11-27"
   },
+  "big-island": {
+    "key": "big-island",
+    "description": "One large irregular island in green and tan, seen from above, on a small patch of blue sea. Plain transparent background, no text.",
+    "file": "assets/library/big-island.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 947674134,
+    "createdAt": "2026-12-10"
+  },
   "brine-shrimp-egg": {
     "key": "brine-shrimp-egg",
     "description": "A single small round sphere, not pointed, in dull tan-brown. It has a smooth, slightly matte shell, one shallow dent on one side, and a small soft highlight near the top. Paper-cutout style with a white sticker border.",
@@ -103,6 +111,14 @@
     "seed": 27589384,
     "createdAt": "2026-11-27"
   },
+  "four-islands": {
+    "key": "four-islands",
+    "description": "Four separate small green and tan islands in a row, seen from above, on a strip of blue sea. Plain transparent background, no text.",
+    "file": "assets/library/four-islands.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 399257494,
+    "createdAt": "2026-12-10"
+  },
   "gallon-jug": {
     "key": "gallon-jug",
     "description": "A plain translucent white plastic gallon jug with a small loop handle and a white screw cap. Plain transparent background, no text.",
@@ -165,6 +181,14 @@
     "file": "assets/library/mammoth.png",
     "model": "fal-ai/flux/dev",
     "seed": 364327708,
+    "createdAt": "2026-12-10"
+  },
+  "mammoth-skeleton": {
+    "key": "mammoth-skeleton",
+    "description": "A complete standing skeleton of a small mammoth made of cream-colored bones: a skull with curved tusks, a curved spine, ribs and four straight legs, side view. Plain transparent background, no text.",
+    "file": "assets/library/mammoth-skeleton.png",
+    "model": "fal-ai/flux/dev",
+    "seed": 170587509,
     "createdAt": "2026-12-10"
   },
   "measuring-tape": {

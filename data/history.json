@@ -180,5 +180,21 @@
       "list",
       "hero"
     ]
+  },
+  {
+    "id": "channel-islands-pygmy-mammoths",
+    "title": "How Tiny Mammoths Ended Up on California's Islands",
+    "series": "HOW IT FORMED",
+    "date": "2026-12-10",
+    "templates": [
+      "title",
+      "big-number",
+      "hero",
+      "compare",
+      "progress",
+      "scale",
+      "hero",
+      "fact"
+    ]
   }
 ]
